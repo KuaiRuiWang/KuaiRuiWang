@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="image/1.png" alt="banner"/>
+</p>
+
 # Hi 👋, I'm CarryWang
 
 ### A passionate Java backend developer from China 🇨🇳
