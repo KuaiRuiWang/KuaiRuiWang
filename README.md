@@ -11,7 +11,7 @@
 - 💬 Ask me about Java, Spring, or any backend-related topics
 
 ---
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=KuaiRuiWang&theme=dark&show_icons=true)
+
 ## 🙋 关于我 | About Me
 
 - 🔥 **热爱新技术** — 在 Spring AI 框架刚发布时就通过阅读官方文档将其集成到自己的项目中，并自行阅读源码解决了国内大模型（千义、DeepSeek 等）与 Spring AI 框架的兼容性问题。
