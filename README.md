@@ -9,7 +9,7 @@
 - 🌱 Currently diving deep into **Java 架构 & 分布式系统**
 - 🎯 Love contributing to open source and building things from 0 to 1
 - 💬 Ask me about Java, Spring, or any backend-related topics
-
+- 📖 最近在研究 **Spring 源码**，**JVM**
 ---
 
 ## 🙋 关于我 | About Me
